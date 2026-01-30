@@ -1,0 +1,23 @@
+=== HOTEL PRICE OPTIMIZATION REPORT ===
+Generated at: 2026-01-30 00:53:42
+
+Hotel: Signiel Seoul
+ - Best Price: 271,749 KRW (Agoda)
+ - Average Price: 312,834 KRW
+ - Potential Savings: 41,086 KRW
+------------------------------
+Hotel: The Shilla Seoul
+ - Best Price: 245,701 KRW (Hotels.com)
+ - Average Price: 274,108 KRW
+ - Potential Savings: 28,407 KRW
+------------------------------
+Hotel: Grand Hyatt Seoul
+ - Best Price: 72,556 KRW (Agoda)
+ - Average Price: 101,011 KRW
+ - Potential Savings: 28,455 KRW
+------------------------------
+Hotel: Four Seasons Hotel Seoul
+ - Best Price: 86,903 KRW (Booking.com)
+ - Average Price: 127,265 KRW
+ - Potential Savings: 40,362 KRW
+------------------------------

@@ -1,0 +1,126 @@
+[
+    {
+        "name": "Signiel Seoul",
+        "prices": [
+            {
+                "provider": "Agoda",
+                "price": 271749,
+                "currency": "KRW",
+                "url": "https://www.agoda.com/search?q=Signiel+Seoul",
+                "is_best_price": true
+            },
+            {
+                "provider": "Hotels.com",
+                "price": 315008,
+                "currency": "KRW",
+                "url": "https://www.hotels.com.com/search?q=Signiel+Seoul"
+            },
+            {
+                "provider": "Expedia",
+                "price": 316025,
+                "currency": "KRW",
+                "url": "https://www.expedia.com/search?q=Signiel+Seoul"
+            },
+            {
+                "provider": "Booking.com",
+                "price": 348556,
+                "currency": "KRW",
+                "url": "https://www.booking.com.com/search?q=Signiel+Seoul"
+            }
+        ],
+        "timestamp": "2026-01-30 00:53:42"
+    },
+    {
+        "name": "The Shilla Seoul",
+        "prices": [
+            {
+                "provider": "Hotels.com",
+                "price": 245701,
+                "currency": "KRW",
+                "url": "https://www.hotels.com.com/search?q=The+Shilla+Seoul",
+                "is_best_price": true
+            },
+            {
+                "provider": "Agoda",
+                "price": 263053,
+                "currency": "KRW",
+                "url": "https://www.agoda.com/search?q=The+Shilla+Seoul"
+            },
+            {
+                "provider": "Booking.com",
+                "price": 274944,
+                "currency": "KRW",
+                "url": "https://www.booking.com.com/search?q=The+Shilla+Seoul"
+            },
+            {
+                "provider": "Expedia",
+                "price": 312734,
+                "currency": "KRW",
+                "url": "https://www.expedia.com/search?q=The+Shilla+Seoul"
+            }
+        ],
+        "timestamp": "2026-01-30 00:53:42"
+    },
+    {
+        "name": "Grand Hyatt Seoul",
+        "prices": [
+            {
+                "provider": "Agoda",
+                "price": 72556,
+                "currency": "KRW",
+                "url": "https://www.agoda.com/search?q=Grand+Hyatt+Seoul",
+                "is_best_price": true
+            },
+            {
+                "provider": "Booking.com",
+                "price": 83638,
+                "currency": "KRW",
+                "url": "https://www.booking.com.com/search?q=Grand+Hyatt+Seoul"
+            },
+            {
+                "provider": "Hotels.com",
+                "price": 105559,
+                "currency": "KRW",
+                "url": "https://www.hotels.com.com/search?q=Grand+Hyatt+Seoul"
+            },
+            {
+                "provider": "Expedia",
+                "price": 142290,
+                "currency": "KRW",
+                "url": "https://www.expedia.com/search?q=Grand+Hyatt+Seoul"
+            }
+        ],
+        "timestamp": "2026-01-30 00:53:42"
+    },
+    {
+        "name": "Four Seasons Hotel Seoul",
+        "prices": [
+            {
+                "provider": "Booking.com",
+                "price": 86903,
+                "currency": "KRW",
+                "url": "https://www.booking.com.com/search?q=Four+Seasons+Hotel+Seoul",
+                "is_best_price": true
+            },
+            {
+                "provider": "Hotels.com",
+                "price": 105448,
+                "currency": "KRW",
+                "url": "https://www.hotels.com.com/search?q=Four+Seasons+Hotel+Seoul"
+            },
+            {
+                "provider": "Agoda",
+                "price": 152990,
+                "currency": "KRW",
+                "url": "https://www.agoda.com/search?q=Four+Seasons+Hotel+Seoul"
+            },
+            {
+                "provider": "Expedia",
+                "price": 163718,
+                "currency": "KRW",
+                "url": "https://www.expedia.com/search?q=Four+Seasons+Hotel+Seoul"
+            }
+        ],
+        "timestamp": "2026-01-30 00:53:42"
+    }
+]
